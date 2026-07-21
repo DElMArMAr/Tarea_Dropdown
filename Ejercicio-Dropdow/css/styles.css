@@ -1,0 +1,57 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 40px;
+}
+
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+/* Contenedor padre */
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+/* Botón */
+.dropdown-btn{
+    background-color: #f37215;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Menú oculto */
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+}
+
+/* Enlaces */
+.dropdown-content a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 12px;
+}
+
+/* Hover de las opciones */
+.dropdown-content a:hover{
+    background-color: #f1f1f1;
+}
+
+/* Mostrar menú */
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+/* Cambiar color del botón */
+.dropdown:hover .dropdown-btn{
+    background-color: #e16a26;
+}
